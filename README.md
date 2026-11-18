@@ -33,21 +33,29 @@ One MATLAB session reproduces the columns, drawn in this order (the positions ar
 ```matlab
 rng(0);
 % sheet "Observers" (observation group, n = 52): Table 1 / Table 2 mean ± SD
-Age         = round(28.28 + 2.42*randn(52,1));            % draws    0-51
-GestAge     = round(39.15 + 1.28*randn(52,1));            % draws   52-103
-Height      = round(10*(158.43 + 7.21*randn(52,1)))/10;   % draws  104-155
-Weight      = round(100*(56.12 + 6.73*randn(52,1)))/100;  % draws  156-207
-Pregnancies = round(2.50 + 0.31*randn(52,1));             % draws  208-259
-OpTime      = round(86.58 + 28.01*randn(52,1));           % draws  260-311
-randn(104,1);                                             % draws  312-415, matched to no column
+obsAge         = round(28.28 + 2.42*randn(52,1));            % Age (years), draws 0-51
+obsGestAge     = round(39.15 + 1.28*randn(52,1));            % Gestational age (weeks), draws 52-103
+obsHeight      = round(10*(158.43 + 7.21*randn(52,1)))/10;   % Height (cm), draws 104-155
+obsWeight      = round(100*(56.12 + 6.73*randn(52,1)))/100;  % Weight (kg), draws 156-207
+obsPregnancies = round(2.50 + 0.31*randn(52,1));             % Number of pregnancies, draws 208-259
+obsOpTime      = round(86.58 + 28.01*randn(52,1));           % Operation time (min), draws 260-311
+randn(104,1);                                                % draws 312-415, matched to no column
 % sheet "Control group" (control group, n = 68): the same eight columns, 8 x 68 draws
-Age         = round(28.16 + 2.38*randn(68,1));            % draws  416-483
-% ... GestAge 484, Height 552, Weight 620, Pregnancies 688, OpTime 756 (means and SDs in replay.py)
-PFMP        = round(20.03 + 2.28*randn(68,1));            % draws  824-891
-PFDS        = round(42.35 + 4.46*randn(68,1));            % draws  892-959
+ctlAge         = round(28.16 + 2.38*randn(68,1));            % Age (years), draws 416-483
+ctlGestAge     = round(38.87 + 1.39*randn(68,1));            % Gestational age (weeks), draws 484-551
+ctlHeight      = round(10*(159.43 + 7.12*randn(68,1)))/10;   % Height (cm), draws 552-619
+ctlWeight      = round(100*(58.32 + 6.32*randn(68,1)))/100;  % Weight (kg), draws 620-687
+ctlPregnancies = round(2.55 + 0.37*randn(68,1));             % Number of pregnancies, draws 688-755
+ctlOpTime      = round(84.26 + 26.35*randn(68,1));           % Operation time (min), draws 756-823
+ctlPFMP        = round(20.03 + 2.28*randn(68,1));            % Pelvic floor muscle potential, draws 824-891
+ctlPFDS        = round(42.35 + 4.46*randn(68,1));            % Pelvic floor dysfunction score, draws 892-959
 % sheet "Observers" again
-PFMP        = round(24.54 + 2.36*randn(52,1));            % draws  960-1011
-PFDS        = round(34.64 + 4.22*randn(52,1));            % draws 1012-1063
+obsPFMP        = round(24.54 + 2.36*randn(52,1));            % Pelvic floor muscle potential, draws 960-1011
+obsPFDS        = round(34.64 + 4.22*randn(52,1));            % Pelvic floor dysfunction score, draws 1012-1063
+% the generated columns, one row per woman
+observers = [obsAge obsGestAge obsHeight obsWeight obsPregnancies obsOpTime obsPFMP obsPFDS];
+control   = [ctlAge ctlGestAge ctlHeight ctlWeight ctlPregnancies ctlOpTime ctlPFMP ctlPFDS];
+disp(observers); disp(control);
 ```
 
 - **Distributions.** All columns are normal draws, rounded to integers (Age, Gestational age, Number of pregnancies, Operation time, the two Pelvic floor scores), to one decimal (Height) or to two decimals (Weight). The means and SDs are not fitted: they are the values printed in Tables 1 and 2.
