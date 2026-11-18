@@ -11,6 +11,10 @@
 
 Yanhong Yang, Hailan Yang, Jingru Ji, Ye Zhao, Yinfang He, Junyan Wu. "Predictive value of abdominal wall scar score for pelvic floor function rehabilitation, vaginal microecology and complications after cesarean section". *PeerJ* 11, e16012 (2023). DOI: [10.7717/peerj.16012](https://doi.org/10.7717/peerj.16012). Europe PMC: [PMC10506580](https://europepmc.org/article/PMC/PMC10506580).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The data are the two sheets of `peerj-11-16012-s001.xlsx` ("Supplemental Information 1 Raw data."): `Observers` (52 rows) and `Control group` (68 rows), transcribed unchanged into `observers.csv` and `control_group.csv`. Each row has Age, Gestational age, Height, Weight, Number of pregnancies, Operation time, two muscle strength grades, Pelvic floor muscle potential, Pelvic floor dysfunction score, six vaginal microecology results and a complication.
@@ -197,7 +201,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding statement). "This work was supported by the Applied Basic Youth Project of Shanxi Province (No. 201901D211479). The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
